@@ -179,9 +179,6 @@ export default function HomePage() {
         <div className="absolute -right-24 top-10 h-80 w-80 rounded-full border-[52px] border-[#e1e8ce] opacity-60" aria-hidden="true" />
         <div className="relative grid items-center gap-14 lg:grid-cols-[1.08fr_0.92fr]">
           <div>
-            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#146b55]/20 bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-[#146b55]">
-              <RadioTower className="h-4 w-4" aria-hidden="true" /> SIH 26109 · Predictive animal health
-            </div>
             <h1 className="max-w-4xl font-serif text-5xl font-bold leading-[0.98] tracking-[-0.045em] text-[#16342d] sm:text-6xl lg:text-7xl">
               See mastitis risk <span className="text-[#c55b2c]">before</span> the clinical signs.
             </h1>
